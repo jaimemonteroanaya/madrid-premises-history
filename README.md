@@ -2,11 +2,13 @@
 
 Type an address in the Chamartín district of Madrid and see every bar, restaurant or other business that has been there since 2014.
 
+**[Try it here](https://jaimemonteroanaya.github.io/madrid-premises-history/)** (in Spanish)
+
 It is meant for somebody about to take over the lease of a bar. They usually have only the seller's version of what happened there before. This is like the history report of a used car, but for premises.
 
-![The page, open on Calle Marcenado 7](results/page.png)
+[![The page, open on Calle Marcenado 7](results/page.png)](https://jaimemonteroanaya.github.io/madrid-premises-history/)
 
-The page is in Spanish, because its users are in Madrid. It covers 1,171 premises: 934 with a bar or restaurant open today, 61 empty or closed, and the rest now used for something else or no longer listed.
+The page covers 1,171 premises: 934 with a bar or restaurant open today, 61 empty or closed, and the rest now used for something else or no longer listed.
 
 ## The idea that did not work
 
@@ -75,10 +77,10 @@ Two names count as the same business when they are at least 70% similar, ignorin
 
 Python 3.11 or later (tested with 3.13).
 
-To see the page, the data is already here:
+To see the page on your own computer, the data is already here:
 
 ```bash
-python -m http.server 8000 --directory web    # then open http://localhost:8000
+python -m http.server 8000 --directory docs    # then open http://localhost:8000
 ```
 
 To repeat everything from the original files:
@@ -100,11 +102,11 @@ The 2026 file is the live one, which the city renews every day, so the numbers m
 | [`src/census.py`](src/census.py) | Reads the files, cleans the names and follows each premises |
 | [`src/labels.py`](src/labels.py) | Makes the census text readable |
 | [`src/build_web.py`](src/build_web.py) | Builds the timelines and the map |
-| [`web/index.html`](web/index.html) | The page, without frameworks |
+| [`docs/index.html`](docs/index.html) | The page, without frameworks |
 
 ## Sources
 
-- **Premises:** [Censo de locales, sus actividades y terrazas](https://datos.madrid.es/dataset/209548-0-censo-locales-historico), Ayuntamiento de Madrid, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files in `web/` are derived from it. The city does not take part in this project or endorse it.
+- **Premises:** [Censo de locales, sus actividades y terrazas](https://datos.madrid.es/dataset/209548-0-censo-locales-historico), Ayuntamiento de Madrid, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files in `docs/` are derived from it. The city does not take part in this project or endorse it.
 - **Neighbourhood borders:** [click_that_hood](https://github.com/codeforgermany/click_that_hood).
 
 Created by [Jaime Montero Anaya](https://github.com/jaimemonteroanaya), with the help of Claude, an AI assistant.
