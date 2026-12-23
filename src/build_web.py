@@ -1,7 +1,7 @@
 """Builds the data of the web page: the history of every food premises of one district.
 
-web/locales.json  one record per premises
-web/fondo.json    the background of the map
+docs/locales.json  one record per premises
+docs/fondo.json    the background of the map
 
 Record keys: i id, d address, m market or shopping centre, b neighbourhood, x y map position,
 s state today, n different food businesses, c business changes in the last four years, and

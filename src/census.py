@@ -8,7 +8,8 @@ import pandas as pd
 from rapidfuzz import fuzz
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA, RESULTS, WEB = ROOT / "data", ROOT / "results", ROOT / "web"
+DATA, RESULTS = ROOT / "data", ROOT / "results"
+WEB = ROOT / "docs"  # GitHub Pages only publishes a folder with this name
 YEARS = range(2014, 2027)
 SAME_NAME = 70  # two names at least this similar (0 to 100) count as the same business
 

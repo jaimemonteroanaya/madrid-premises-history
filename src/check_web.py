@@ -23,7 +23,7 @@ def rows(year):
 
 
 def main():
-    premises = json.loads((ROOT / "web" / "locales.json").read_text(encoding="utf-8"))
+    premises = json.loads((ROOT / "docs" / "locales.json").read_text(encoding="utf-8"))
     # Sorted first, so that the sample does not depend on the order of the file
     premises.sort(key=lambda r: r["i"])
     sample = {str(r["i"]): r for r in random.Random(SEED).sample(premises, SAMPLE)}
