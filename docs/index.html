@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historial de locales Chamartín</title>
+<meta name="claude:search" content="Buscador del historial de bares y restaurantes del distrito de Chamartín, en Madrid. Se escribe una dirección o un nombre y se ve qué negocios ha tenido ese local desde 2014, con una línea de años, un mapa del distrito y una lista filtrable. Parecido a un informe de historial de un coche, pero para locales de hostelería.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..112,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#190f0f);--ink:light-dark(#1d1212,#f6ecea);--mut:light-dark(#6a5856,#bda8a5);--line:light-dark(#dccfcd,#463130);--soft:light-dark(#f6f0f0,#261817);--red:light-dark(#a3121b,#ff8a85);--band:light-dark(#a3121b,#7a0c14);--sel:light-dark(#1546a8,#8fb6ff);--p1:light-dark(#dfa09e,#8d4c4a);--p2:light-dark(#cc3f42,#e46a67);--p3:light-dark(#6d0911,#ffd2ce)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:85%;font-weight:750;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:32px}p{margin:0;max-width:68ch}
+.band{padding:clamp(24px,3.5vw,48px) max(4vw,16px)}.in{max-width:1180px;margin:auto}
+button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--sel);outline-offset:2px}a{color:var(--sel)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--band);color:#fff}header h1{font-size:clamp(32px,5vw,50px);line-height:1.03}header p{margin:10px 0 20px}
+.busca{position:relative;max-width:760px}.busca label{display:block;font-weight:650;margin-bottom:6px}
+#q{width:100%;height:56px;border:0;border-radius:4px;padding:0 16px;font-size:19px;background:#fff;color:#1d1212}#q::placeholder{color:#6a5856}header :focus-visible{outline-color:#fff}
+#sug{position:absolute;z-index:5;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--bg);color:var(--ink);border-radius:4px;box-shadow:0 10px 30px #0006;max-height:380px;overflow:auto}
+#sug li{padding:9px 12px;cursor:pointer;border-radius:3px;min-height:44px}#sug li[aria-selected=true],#sug li:hover{background:var(--soft)}#sug small{display:block;color:var(--mut);font-size:14px}
+</style>
+<header class="band"><div class="in"><h1>¿Qué ha habido antes en este local?</h1>
+<p>Bares, restaurantes y cafeterías del distrito de Chamartín, año a año desde 2014.</p>
+<div class="busca"><label for="q">Busca una calle o el nombre de un bar</label>
+<input id="q" type="search" autocomplete="off" placeholder="Por ejemplo: Clara del Rey 4" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list"><ul id="sug" role="listbox" hidden></ul></div></div></header>
+<style>
+#top{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:660px){#top{grid-template-columns:minmax(0,1fr)}}
+#ficha h2{font-size:clamp(28px,4vw,40px)}#ficha .lug{color:var(--mut);margin:6px 0 18px}#ficha .est{display:inline-block;padding:3px 10px;border-radius:3px;background:var(--soft);color:var(--ink);font-weight:650}
+.num{display:flex;gap:28px;flex-wrap:wrap;padding:14px 0;border-block:2px solid var(--ink);margin-bottom:10px}.num b{display:block;font-size:40px;line-height:1;font-stretch:85%}.num span{font-size:15px;color:var(--mut)}
+.t{padding:10px 0;border-bottom:1px solid var(--line)}.t div:first-child{display:flex;justify-content:space-between;gap:12px}.t strong{overflow-wrap:anywhere}.t span{white-space:nowrap;font-variant-numeric:tabular-nums}.t small{color:var(--mut);font-size:14px}
+.t .bar{height:12px;background:var(--soft);margin-top:5px;position:relative}.t i{position:absolute;inset-block:0;background:var(--red)}.t.o i{background:var(--mut)}.t.v i{background:repeating-linear-gradient(135deg,var(--mut) 0 2px,transparent 2px 6px)}
+.eje{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);padding-top:4px}#ficha .nota{margin-top:16px;padding:14px 16px;background:var(--soft)}#ficha .otros{margin-top:14px}
+.lk{border:0;background:none;color:var(--sel);text-decoration:underline;padding:10px 12px 10px 0;cursor:pointer;min-height:44px;text-align:left}
+#mapa svg{width:100%;height:auto;display:block}#mapa p{font-size:14px;color:var(--mut);margin-top:8px}#mapa p b{color:var(--ink)}.k{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:4px}
+#mapa circle{cursor:pointer}
+</style>
+<main><section class="band"><div class="in" id="top"><article id="ficha" aria-live="polite"><p id="carga">Cargando los locales…</p></article>
+<div id="mapa"><svg id="svg" role="img" aria-label="Mapa de los locales de hostelería de Chamartín"></svg>
+<p>Cada punto es un local. Negocios de hostelería desde 2014: <span class="k" style="background:var(--p1)"></span><b>uno</b>, <span class="k" style="background:var(--p2)"></span><b>dos</b>, <span class="k" style="background:var(--p3)"></span><b>tres o más</b>. En gris, el resto de locales a pie de calle.</p></div></div></section>
+<style>
+#lista{background:var(--soft)}.fil{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.fil label{font-size:14px;color:var(--mut);flex:1 1 170px}.fil select{display:block;width:100%;height:46px;margin-top:3px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);padding:0 10px;font-size:16px}
+.r{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,1fr);gap:4px 18px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:11px 0;cursor:pointer;align-items:center}.r:hover b{text-decoration:underline}.r span{overflow-wrap:anywhere}.r small{color:var(--mut);font-size:14px}
+.tira{display:grid;grid-template-columns:repeat(13,1fr);gap:1px;height:18px}.tira i{background:var(--line)}.tira .a{background:var(--p2)}.tira .z{background:var(--p3)}.tira .o{background:var(--mut);opacity:.55}.tira .n{background:none}
+@media(max-width:660px){.r{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.r .tira{grid-column:1/-1}}
+#mas{margin-top:18px;height:48px;padding:0 22px;border:2px solid var(--ink);background:none;border-radius:4px;font-weight:650;cursor:pointer}
+</style>
+<section class="band" id="lista"><div class="in"><h2>Todos los locales</h2>
+<div class="fil"><label for="fb">Barrio<select id="fb"><option value="">Todos</option></select></label>
+<label for="fs">Situación hoy<select id="fs"><option value="h">Hostelería abierta</option><option value="v">Vacíos</option><option value="o">Con otro negocio</option><option value="">Todos</option></select></label>
+<label for="fo">Ordenar por<select id="fo"><option value="n">Más negocios</option><option value="u">Cambio más reciente</option><option value="d">Calle</option></select></label></div>
+<p id="cta"></p><p style="font-size:14px;color:var(--mut);margin:4px 0 12px">Cada casilla es un año, de 2014 a 2026. El rojo cambia de tono cuando cambia el negocio; en gris oscuro, un negocio que no es de hostelería; en gris claro, vacío.</p>
+<div id="rows"></div><button id="mas" type="button">Ver 30 más</button></div></section>
+<style>
+#dice .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px 56px;margin-top:20px}#dice h3{font-size:20px;margin-bottom:10px}
+.b{display:grid;grid-template-columns:120px 1fr 48px;gap:10px;align-items:center;padding:5px 0}.b div{background:var(--soft);height:24px}.b i{display:block;height:100%;background:var(--red)}.b b{text-align:right}
+#dice ul{padding-left:20px;margin:0;max-width:70ch}#dice li{margin:7px 0}
+</style>
+<section class="band" id="dice"><div class="in"><h2>Los locales que más han cambiado aguantan menos</h2>
+<p style="margin-top:10px">Bares y restaurantes de todo Madrid que seguían con el mismo negocio cuatro años después, según cuántas veces habían cambiado en los cuatro anteriores.</p>
+<div class="dos"><div><h3>De 2022 a 2026</h3><div id="b1"></div></div><div><h3>De 2018 a 2022</h3><div id="b2"></div></div></div>
+<p style="margin-top:16px">Es una media, no una predicción para un local concreto, y no dice cuál es la causa: puede ser el alquiler, la calle o quien lo llevaba.</p>
+<h3 style="margin:36px 0 8px">Qué hay que saber antes de fiarse</h3><ul>
+<li><strong>Hay una foto por año</strong>, la de diciembre (noviembre en 2017). Un negocio que abrió y cerró entre dos fotos no aparece, y las fechas son aproximadas.</li>
+<li><strong>Un nombre nuevo no siempre es un dueño nuevo.</strong> Puede ser el mismo dueño con otra marca, y un traspaso que conserva el nombre no se ve.</li>
+<li><strong>El Ayuntamiento a veces tarda en actualizar</strong> la ficha de un local, así que conviene pasar por la puerta.</li>
+<li><strong>Los nombres están como en el censo</strong>, con sus erratas.</li></ul>
+<p style="margin-top:20px;font-size:14px;color:var(--mut)">Fuente: <a href="https://datos.madrid.es/dataset/209548-0-censo-locales-historico">Censo de locales y actividades, Ayuntamiento de Madrid</a> (CC BY 4.0), con datos hasta el 22 de diciembre de 2026. Elaboración: <a href="https://github.com/jaimemonteroanaya/madrid-premises-history">Jaime Montero Anaya</a>. El Ayuntamiento no participa en esta página.</p></div></section></main>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const nrm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9ñ ]/g,' ').replace(/\b(calle|avenida|paseo|plaza|de|del|la|el|los|las)\b/g,' ').replace(/\s+/g,' ').trim();
+const EST={h:'Hostelería abierta',v:'Vacío o cerrado',o:'Ahora es otro negocio',b:'Ya no figura como local',u:'Convertido en vivienda'};
+const R=[[76,71,58],[71,67,53]],ET=['Ningún cambio','Un cambio','Dos o más'];
+[1,2].forEach(k=>$('b'+k).innerHTML=R[k-1].map((v,j)=>`<div class="b"><span>${ET[j]}</span><div><i style="width:${v}%"></i></div><b>${v}%</b></div>`).join(''));
+let L=[],by={},F,sel,lim=30,act=-1,hits=[];
+const nom=s=>s[3]||(s[0]=='h'?'Hostelería, sin nombre en el censo':s[0]=='o'?'Otro negocio, sin nombre':EST[s[0]]);
+const anos=(a,b)=>a==b?''+a:a+'–'+b;
+const ahora=l=>{const s=l.h[l.h.length-1];return s[0]=='h'||s[0]=='o'?nom(s):EST[l.s]};
+function ficha(id,mover){const l=by[id];if(!l)return;sel=l;
+ const menos=Math.round(100*L.filter(x=>x.n<l.n).length/L.length),igual=Math.round(100*L.filter(x=>x.n==1).length/L.length),u=l.h[l.h.length-1];
+ const k=Math.min(l.c,2),otros=L.filter(x=>x.d==l.d&&x!=l);
+ $('ficha').innerHTML=`<h2>${esc(l.d)}</h2><p class="lug">${l.m?esc(l.m)+', ':''}${esc(l.b)} · <span class="est">${EST[l.s]}</span></p>
+ <div class="num"><div><b>${l.n}</b><span>${l.n==1?'negocio':'negocios'} de hostelería<br>desde ${l.h[0][1]}</span></div><div><b>${u[1]==2014?'12+':u[2]-u[1]||'<1'}</b><span>${(u[2]-u[1]==1&&u[1]!=2014)||u[2]==u[1]?'año':'años'} en la<br>situación actual</span></div></div>
+ <p>${l.n==1?`Como el ${igual}% de los locales del distrito, solo consta un negocio de hostelería.`:menos>98?'Es de los locales del distrito que más negocios ha tenido.':`Ha tenido más negocios que el ${menos}% de los locales del distrito.`}</p>
+ <div style="margin-top:8px">${l.h.slice().reverse().map(s=>`<div class="t ${s[0]=='h'?'h':s[0]=='o'?'o':'v'}"><div><strong>${esc(nom(s))}</strong><span>${s[1]==2014?(s[2]==2014?'2014':'2014 o antes–'+s[2]):anos(s[1],s[2])}</span></div><small>${esc(s[4]||'')}</small><div class="bar"><i style="left:${(s[1]-2014)/13*100}%;width:${(s[2]-s[1]+1)/13*100}%"></i></div></div>`).join('')}<div class="eje"><span>2014</span><span>2020</span><span>2026</span></div></div>
+ ${l.s=='h'&&l.h[0][1]<=2022?`<p class="nota">En los últimos cuatro años ${['no ha cambiado de negocio','ha cambiado de negocio una vez',`ha cambiado de negocio ${l.c} veces`][k]}. En Madrid, el <strong>${R[0][k]}%</strong> de los locales en ese caso seguía con el mismo negocio cuatro años después.</p>`:''}
+ ${otros.length?`<div class="otros">En este mismo número:<br>${otros.slice(0,8).map(x=>`<button class="lk" type="button" data-id="${x.i}">${esc(ahora(x))}</button>`).join('')}${otros.length>8?`y ${otros.length-8} más`:''}</div>`:''}
+ <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.d+', Madrid')}">Ver la calle en Google Maps</a></p>`;
+ marca();try{history.replaceState(null,'','#local-'+id)}catch(e){}
+ if(mover)$('ficha').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
+function marca(){const m=$('sel');if(m&&sel){m.style.display=sel.x?'':'none';if(sel.x){m.setAttribute('cx',sel.x);m.setAttribute('cy',sel.y)}}}
+function mapa(){const w=F.w,P=L.filter(l=>l.x).sort((a,b)=>a.n-b.n),halo='paint-order="stroke" stroke="var(--bg)" stroke-width="5" stroke-linejoin="round"';
+ $('svg').setAttribute('viewBox',`-14 -10 ${w+28} 1056`);
+ $('svg').innerHTML=F.barrios.map(b=>`<path d="${b[1]}" fill="var(--soft)" stroke="var(--line)" stroke-width="2.5"/>`).join('')+`<path d="${F.puntos.map(p=>`M${p[0]} ${p[1]}h0`).join('')}" stroke="var(--line)" stroke-width="3.4" stroke-linecap="round" fill="none"/>`+
+ P.map(l=>`<circle cx="${l.x}" cy="${l.y}" r="${l.n>2?7.5:l.n>1?6:4.6}" fill="var(--p${Math.min(l.n,3)})" data-id="${l.i}"><title>${esc(l.d+': '+ahora(l))}</title></circle>`).join('')+
+ F.etq.map(b=>`<text x="${b[1]}" y="${b[2]}" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)" pointer-events="none" ${halo}>${b[0]}</text>`).join('')+
+ `<circle id="sel" r="13" fill="none" stroke="var(--sel)" stroke-width="6" pointer-events="none"/>`;marca()}
+const tira=l=>{const c=Array(13).fill('n');let t=0,pr='';l.h.forEach(s=>{if(s[0]=='h'&&s[3]!=pr){t++;pr=s[3]}for(let y=s[1];y<=s[2];y++)c[y-2014]=s[0]=='h'?(t%2?'a':'z'):s[0]=='o'?'o':''});return`<span class="tira" aria-hidden="true">${c.map(x=>`<i class="${x}"></i>`).join('')}</span>`};
+function lista(){const b=$('fb').value,s=$('fs').value,o=$('fo').value,ul=l=>l.h[l.h.length-1][1];
+ const X=L.filter(l=>(!b||l.b==b)&&(!s||l.s==s)).sort((p,q)=>o=='n'?q.n-p.n||p.d.localeCompare(q.d,'es',{numeric:true}):o=='u'?ul(q)-ul(p)||q.n-p.n:p.d.localeCompare(q.d,'es',{numeric:true}));
+ $('cta').textContent=X.length+(X.length==1?' local':' locales');
+ $('rows').innerHTML=X.slice(0,lim).map(l=>`<button class="r" type="button" data-id="${l.i}"><span><b>${esc(l.d)}</b><br><small>${esc(l.b)}</small></span><span>${esc(ahora(l))}<br><small>${l.n} ${l.n==1?'negocio':'negocios'} de hostelería</small></span>${tira(l)}</button>`).join('');$('mas').hidden=X.length<=lim}
+function busca(){const v=nrm($('q').value);act=-1;hits=[];if(v.length>1){const w=v.split(' ');hits=L.map(l=>{const pal=l.k.split(' ');let p=0;for(const x of w){const e=pal.includes(x);if(e)p+=2;else if(/^\d+$/.test(x)?pal.some(y=>/^\d/.test(y)&&y.startsWith(x)):l.k.includes(x))p+=1;else return null}return[p,l]}).filter(Boolean).sort((a,b)=>b[0]-a[0]||a[1].d.localeCompare(b[1].d,'es',{numeric:true})).slice(0,12).map(x=>x[1])}
+ pinta(v.length>1)}
+function pinta(on){$('sug').hidden=!on;$('q').setAttribute('aria-expanded',on);$('sug').innerHTML=hits.map((l,j)=>{const w=nrm($('q').value).split(' ').filter(x=>/[a-z]/.test(x)),an=l.h.find(s=>s[3]&&w.length&&w.every(x=>nrm(s[3]).includes(x)));return`<li id="s${j}" role="option" aria-selected="${j==act}" data-id="${l.i}">${esc(l.d)}<small>${esc(ahora(l))}${an&&an[3]!=ahora(l)?', antes '+esc(an[3]):''}</small></li>`}).join('')||'<li>No hay ningún local de hostelería con eso en Chamartín. Prueba solo con la calle.</li>';
+ act>=0?$('q').setAttribute('aria-activedescendant','s'+act):$('q').removeAttribute('aria-activedescendant')}
+const elige=id=>{const l=by[id];if(!l)return;$('q').value=l.d;$('sug').hidden=true;$('q').setAttribute('aria-expanded',false);ficha(id,innerWidth<661)};
+$('q').addEventListener('input',e=>{if(L.length)busca()});
+$('q').addEventListener('keydown',e=>{if(e.key=='ArrowDown'||e.key=='ArrowUp'){if(!hits.length)return;e.preventDefault();act=(act+(e.key=='ArrowDown'?1:hits.length+(act<0?1:0)-1))%hits.length;pinta(true);$('s'+act).scrollIntoView({block:'nearest'})}else if(e.key=='Enter'){e.preventDefault();const l=hits[Math.max(act,0)];if(l)elige(l.i)}else if(e.key=='Escape')$('sug').hidden=true});
+$('sug').addEventListener('pointerdown',e=>e.preventDefault());$('sug').addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)elige(t.dataset.id)});
+$('q').addEventListener('blur',()=>{$('sug').hidden=true;$('q').setAttribute('aria-expanded',false)});
+for(const i of['fb','fs','fo'])$(i).addEventListener('change',()=>{lim=30;lista()});
+$('mas').addEventListener('click',()=>{lim+=30;lista()});
+for(const i of['rows','ficha','svg'])$(i).addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)ficha(t.dataset.id,i!='svg'||innerWidth<661)});
+const hash=()=>(location.hash.match(/^#local-(\d+)$/)||[])[1];addEventListener('hashchange',()=>{const h=hash();if(h&&by[h]&&by[h]!=sel)ficha(h)});
+Promise.all(['locales.json','fondo.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,f])=>{L=a;F=f[0];
+ for(const l of L){by[l.i]=l;l.k=nrm(l.d+' '+l.m+' '+l.h.map(s=>s[3]).join(' '))}
+ $('fb').insertAdjacentHTML('beforeend',[...new Set(L.map(l=>l.b))].sort((x,y)=>x.localeCompare(y,'es')).map(b=>`<option>${esc(b)}</option>`).join(''));
+ mapa();lista();ficha(by[hash()]?hash():L[0].i)}).catch(()=>{$('carga')&&($('carga').textContent='No se han podido cargar los datos. Recarga la página.')});
+}
+</script>
+</body></html>
