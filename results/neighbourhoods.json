@@ -1,0 +1,22 @@
+{
+  "2016-2021": {
+    "open_at_start": 16432,
+    "comparable": 14980,
+    "same_business": 0.661,
+    "still_food": 0.842
+  },
+  "2021-2026": {
+    "open_at_start": 16193,
+    "comparable": 14719,
+    "same_business": 0.702,
+    "still_food": 0.899
+  },
+  "correlation_by_neighbourhood": {
+    "groups": 102,
+    "pearson": -0.03
+  },
+  "correlation_by_district": {
+    "groups": 21,
+    "pearson": -0.01
+  }
+}

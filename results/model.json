@@ -1,0 +1,52 @@
+{
+  "premises": {
+    "train": 15234,
+    "test": 14808
+  },
+  "same_business_after_4_years": {
+    "2018-2022": {
+      "none": {
+        "same_business": 0.71,
+        "premises": 12463,
+        "margin_95": 0.008
+      },
+      "one": {
+        "same_business": 0.669,
+        "premises": 2308,
+        "margin_95": 0.019
+      },
+      "two or more": {
+        "same_business": 0.527,
+        "premises": 463,
+        "margin_95": 0.045
+      }
+    },
+    "2022-2026": {
+      "none": {
+        "same_business": 0.76,
+        "premises": 11647,
+        "margin_95": 0.008
+      },
+      "one": {
+        "same_business": 0.707,
+        "premises": 2861,
+        "margin_95": 0.017
+      },
+      "two or more": {
+        "same_business": 0.577,
+        "premises": 300,
+        "margin_95": 0.056
+      }
+    }
+  },
+  "auc_on_2022_2026": {
+    "district": 0.521,
+    "kind of place": 0.514,
+    "history of the premises": 0.545,
+    "competition nearby": 0.496,
+    "chain": 0.526,
+    "terrace": 0.529,
+    "all, logistic regression": 0.554,
+    "all, boosted trees": 0.556
+  }
+}
