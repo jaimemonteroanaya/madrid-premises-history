@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=3.0
+pyarrow>=17
+pyproj>=3.6
+pytest>=8
+rapidfuzz>=3.9
+scikit-learn>=1.6
+scipy>=1.14
